@@ -233,7 +233,7 @@ Az adatbázist és naplót használó komponensek dependenciákon keresztül mut
 </p>
 
 <p align = "center">
-9. ábra. A CAFF webshop rendszer komponens diagramja</p>
+8. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 ### A rendszer viselkedése
 
@@ -247,7 +247,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-10. ábra. A CAFF webshop rendszer komponens diagramja</p>
+9. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### Bejelentkezés
 
@@ -256,7 +256,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-11. ábra. A CAFF webshop rendszer komponens diagramja</p>
+10. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### CAFF letöltése
 
@@ -265,7 +265,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-12. ábra. A CAFF webshop rendszer komponens diagramja</p>
+11. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### CAFF feltöltése
 
@@ -274,7 +274,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-13. ábra. A CAFF webshop rendszer komponens diagramja</p>
+12. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### CAFF keresés
 
@@ -283,7 +283,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-14. ábra. A CAFF webshop rendszer komponens diagramja</p>
+13. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### Megjegyzés hozzáadása
 
@@ -292,7 +292,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-15. ábra. A CAFF webshop rendszer komponens diagramja</p>
+14. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### Felhasználói adat módosítása
 
@@ -301,7 +301,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-16. ábra. A CAFF webshop rendszer komponens diagramja</p>
+15. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 > Megjegyzés: Az admin adat módosítása is ugyanígy történik, ahhoz nem készült külön szekvencia diagram.
 
@@ -312,7 +312,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-17. ábra. A CAFF webshop rendszer komponens diagramja</p>
+16. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 ## Tesztelési terv
 
