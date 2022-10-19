@@ -86,7 +86,7 @@ A felhasználók többfajta use-case-ben is megjelennek, a biztonsági követelm
 </p>
 
 <p align = "center">
-X. ábra. A felhasználókhoz és adminisztrátorokhoz köthető use-case-ek kiegészítve</p>
+3. ábra. A felhasználókhoz és adminisztrátorokhoz köthető use-case-ek kiegészítve</p>
 
 A logikai assetek meghatározásához létrehozunk egy adatfolyamot, ami az előző use case megvalósításához szükséges. A megrendelő szeretne távoli elérést a rendszerhez, ezért úgy döntöttünk, hogy a rendszer felületét böngészőben fogjuk megjeleníteni a felhasználók számára. Mivel a legtöbb tevékenység bejelentkezéshez kötött, szükség van egy autentikációt megvalósító komponensre. Ennek a komponensnek szüksége van a felhasználó adataira, ezt egy adatbázisban fogjuk tárolni. A felhasználóknak biztosítani kell, hogy megnézhessék vagy módosíthassák a felhasználói adataikat.
 
@@ -103,7 +103,7 @@ Mindegyik adatkezelő logikai asset felhasználja a hozzáférés-védelmi kompo
 </p>
 
 <p align = "center">
-X. ábra. A rendszer adatfolyam ábrája a felhasználói interakciók elemzése után</p>
+4. ábra. A rendszer adatfolyam ábrája a felhasználói interakciók elemzése után</p>
 
 ##### Adminisztrátori use-case-ek vizsgálata
 
@@ -116,7 +116,7 @@ Az adminisztrátori folyamatok nem sokat tesznek hozzá az adatfolyam diagramhoz
 </p>
 
 <p align = "center">
-X. ábra. A rendszer adatfolyam ábrája az adminisztrátori interakciók elemzése után</p>
+5. ábra. A rendszer adatfolyam ábrája az adminisztrátori interakciók elemzése után</p>
 
 ##### Végső assetek meghatározása
 
@@ -203,7 +203,7 @@ A session érvényességét szerver oldalon ellenőrizzük. Figyelünk, hogy ne 
 
 ### Rendszer struktúrája
 
-A rendszer több komponensből áll, amiket a X. ábra szemléltet. A rendszer összesen 9 interfészt nyújt a felhasználók számára.
+A rendszer több komponensből áll, amiket a 6. ábra szemléltet. A rendszer összesen 9 interfészt nyújt a felhasználók számára.
 
 - Regisztráció: Ezen az interfészen keresztül tudnak a felhasználók felhasználói fiókot létrehozni saját maguknak.
 - Bejelentkezés: A felhasználók ezen az interfészen keresztül tudnak bejelentkezni a rendszerbe.
@@ -222,9 +222,9 @@ A felhasználói és személyes adatokat a felhasználói adatbázisban tárolju
 </p>
 
 <p align = "center">
-X. ábra. A CAFF webshop rendszer komponens diagramja</p>
+7. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
-A rendszer komponens diagramján az UMLsec segítségével jelenítünk meg biztonsági követelményeket, ahogy az a X. ábrán látható. A rendszer szempontjából kritikus fontosságú erőforrások az adatbázisok és a napló, ezért ezeket \<\<critical\>\> sztereotípiával látjuk el. A felhasználói adatbázis és a CAFF adatbázis esetében tagged value-kal jelezzük a kritikus fontosságú aspektusokat, ezek látszanak az ábrán a kommentes részekben.
+A rendszer komponens diagramján az UMLsec segítségével jelenítünk meg biztonsági követelményeket, ahogy az a 8. ábrán látható. A rendszer szempontjából kritikus fontosságú erőforrások az adatbázisok és a napló, ezért ezeket \<\<critical\>\> sztereotípiával látjuk el. A felhasználói adatbázis és a CAFF adatbázis esetében tagged value-kal jelezzük a kritikus fontosságú aspektusokat, ezek látszanak az ábrán a kommentes részekben.
 
 Az adatbázist és naplót használó komponensek dependenciákon keresztül mutatják függésüket az erőforrásoktól. Ezeken szintén sztereotípiákkal jelezzük a felhasználás során biztosítandó biztonsági követelményeket. A felhasználók számára elérhető interfészeken tagged value-k mutatják, hogy az azt megvalósító komponenseknek a rendszer milyen megvalósító komponenseknek a rendszer milyen aspektusait kell megvédeniük, ezek szintén látszanak az ábrán a komment szekciókban.
 
@@ -233,7 +233,7 @@ Az adatbázist és naplót használó komponensek dependenciákon keresztül mut
 </p>
 
 <p align = "center">
-X. ábra. A CAFF webshop rendszer komponens diagramja</p>
+9. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 ### A rendszer viselkedése
 
@@ -253,7 +253,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-X. ábra. A CAFF webshop rendszer komponens diagramja</p>
+10. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### CAFF letöltése
 
@@ -262,7 +262,7 @@ X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 </p>
 
 <p align = "center">
-X. ábra. A CAFF webshop rendszer komponens diagramja</p>
+11. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### CAFF feltöltése
 
@@ -271,7 +271,7 @@ X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 </p>
 
 <p align = "center">
-X. ábra. A CAFF webshop rendszer komponens diagramja</p>
+12. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### CAFF keresés
 
@@ -280,7 +280,7 @@ X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 </p>
 
 <p align = "center">
-X. ábra. A CAFF webshop rendszer komponens diagramja</p>
+13. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### Megjegyzés hozzáadása
 
@@ -289,7 +289,7 @@ X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 </p>
 
 <p align = "center">
-X. ábra. A CAFF webshop rendszer komponens diagramja</p>
+14. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### Felhasználói adat módosítása
 
@@ -298,7 +298,7 @@ X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 </p>
 
 <p align = "center">
-X. ábra. A CAFF webshop rendszer komponens diagramja</p>
+15. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 > Megjegyzés: Az admin adat módosítása is ugyanígy történik, ahhoz nem készült külön szekvencia diagram.
 
@@ -309,7 +309,7 @@ X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 </p>
 
 <p align = "center">
-X. ábra. A CAFF webshop rendszer komponens diagramja</p>
+16. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 ## Tesztelési terv
 
