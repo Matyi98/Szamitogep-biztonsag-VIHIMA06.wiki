@@ -222,9 +222,9 @@ A felhasználói és személyes adatokat a felhasználói adatbázisban tárolju
 </p>
 
 <p align = "center">
-7. ábra. A CAFF webshop rendszer komponens diagramja</p>
+6. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
-A rendszer komponens diagramján az UMLsec segítségével jelenítünk meg biztonsági követelményeket, ahogy az a 8. ábrán látható. A rendszer szempontjából kritikus fontosságú erőforrások az adatbázisok és a napló, ezért ezeket \<\<critical\>\> sztereotípiával látjuk el. A felhasználói adatbázis és a CAFF adatbázis esetében tagged value-kal jelezzük a kritikus fontosságú aspektusokat, ezek látszanak az ábrán a kommentes részekben.
+A rendszer komponens diagramján az UMLsec segítségével jelenítünk meg biztonsági követelményeket, ahogy az a 7. ábrán látható. A rendszer szempontjából kritikus fontosságú erőforrások az adatbázisok és a napló, ezért ezeket \<\<critical\>\> sztereotípiával látjuk el. A felhasználói adatbázis és a CAFF adatbázis esetében tagged value-kal jelezzük a kritikus fontosságú aspektusokat, ezek látszanak az ábrán a kommentes részekben.
 
 Az adatbázist és naplót használó komponensek dependenciákon keresztül mutatják függésüket az erőforrásoktól. Ezeken szintén sztereotípiákkal jelezzük a felhasználás során biztosítandó biztonsági követelményeket. A felhasználók számára elérhető interfészeken tagged value-k mutatják, hogy az azt megvalósító komponenseknek a rendszer milyen megvalósító komponenseknek a rendszer milyen aspektusait kell megvédeniük, ezek szintén látszanak az ábrán a komment szekciókban.
 
@@ -233,7 +233,7 @@ Az adatbázist és naplót használó komponensek dependenciákon keresztül mut
 </p>
 
 <p align = "center">
-8. ábra. A CAFF webshop rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+7. ábra. A CAFF webshop rendszer komponens diagramja UMLsec kiterjesztéssel</p>
 
 ### A rendszer viselkedése
 
@@ -247,7 +247,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-9. ábra. Regisztráció szekvencia diagram</p>
+8. ábra. Regisztráció szekvencia diagram</p>
 
 #### Bejelentkezés
 
@@ -256,7 +256,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-10. ábra. Bejelentkezés szekvencia diagram</p>
+9. ábra. Bejelentkezés szekvencia diagram</p>
 
 #### CAFF letöltése
 
@@ -265,7 +265,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-11. ábra. CAFF letöltése szekvencia diagram</p>
+10. ábra. CAFF letöltése szekvencia diagram</p>
 
 #### CAFF feltöltése
 
@@ -274,7 +274,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-12. ábra. CAFF feltöltése szekvencia diagram</p>
+11. ábra. CAFF feltöltése szekvencia diagram</p>
 
 #### CAFF keresés
 
@@ -283,7 +283,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-13. ábra. CAFF keresés szekvencia diagram</p>
+12. ábra. CAFF keresés szekvencia diagram</p>
 
 #### Megjegyzés hozzáadása
 
@@ -292,7 +292,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-14. ábra. Megjegyzés hozzáadása szekvencia diagram</p>
+13. ábra. Megjegyzés hozzáadása szekvencia diagram</p>
 
 #### Felhasználói adat módosítása
 
@@ -301,7 +301,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-15. ábra. Felhasználói adat módosítása szekvencia diagram</p>
+14. ábra. Felhasználói adat módosítása szekvencia diagram</p>
 
 > Megjegyzés: Az admin adat módosítása is ugyanígy történik, ahhoz nem készült külön szekvencia diagram.
 
@@ -312,7 +312,7 @@ diagrammot készítettünk.
 </p>
 
 <p align = "center">
-16. ábra. Felhasználói adat lekérdezése szekvencia diagram</p>
+15. ábra. Felhasználói adat lekérdezése szekvencia diagram</p>
 
 ## Tesztelési terv
 
