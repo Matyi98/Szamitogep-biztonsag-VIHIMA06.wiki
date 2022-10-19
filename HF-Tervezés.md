@@ -11,14 +11,14 @@ Az alábbi lista tartalmazza a funkcionális követelményeket:
 - Felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni.
 - A rendszerben kell legyen adminisztrátor felhasználó, aki tud adatokat módosítani és törölni.
 
-![use-case](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/use-case.png)
+![use-case](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/use-case.png)
 
 <p align = "center">
 1. ábra. A rendszer felhasználási szcenáriói</p>
 
 ### Biztonsági követelmények és célok
 
-![integrity](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/integrity.png)
+![integrity](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/integrity.png)
 
 <p align = "center">
 2. ábra. A CAFF webshop és környezete</p>
@@ -77,7 +77,7 @@ A fizikai assetek meghatározása itt most triviális a use case-ek alapján. Sz
 
 A felhasználók többfajta use-case-ben is megjelennek, a biztonsági követelmények kielégítéséhez azonban újabb use case-eket kell felvenni. Az egyes tevékenységek között megkötéseket is felveszünk. A CAFF megtekintésén és a regisztráción kívül a többi folyamathoz belépés szükséges, illetve a belépést megelőzheti a regisztráció. A leírt dolgokat ábrázolja a következő use case diagram:
 
-![use-case-extended-with-securityreqs](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/use-case-extended-with-securityreqs.png)
+![use-case-extended-with-securityreqs](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/use-case-extended-with-securityreqs.png)
 
 <p align = "center">
 X. ábra. A felhasználókhoz és adminisztrátorokhoz köthető use-case-ek kiegészítve</p>
@@ -92,7 +92,7 @@ Mindegyik adatkezelő logikai asset felhasználja a hozzáférés-védelmi kompo
 
 > Megjegyzés: Az adatfolyam bonyolultsága miatt néhány adatfolyam-nyíl számmal van ellátva. Ezek megmutatják, hogy melyik nyíl eleje, melyik nyíl véghez tartozik.
 
-![Data-flow-extended-with-users](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/Data-flow-extended-with-users.png)
+![Data-flow-extended-with-users](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/Data-flow-extended-with-users.png)
 
 <p align = "center">
 X. ábra. A rendszer adatfolyam ábrája a felhasználói interakciók elemzése után</p>
@@ -103,7 +103,7 @@ Az adminisztrátorok itt most felhasználók, csak több joguk van ahhoz, hogy m
 
 Az adminisztrátori folyamatok nem sokat tesznek hozzá az adatfolyam diagramhoz. Az hogy milyen adatot törölhetnek, módosíthatnak, csak a szerepköröktől függ, amire a hozzáférés-védelmi komponens figyel. Ezért a végső ábra csak az adminisztrátor emberi assettel egészül ki.
 
-![data-flow-2](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/data-flow-2.png)
+![data-flow-2](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/data-flow-2.png)
 
 <p align = "center">
 X. ábra. A rendszer adatfolyam ábrája az adminisztrátori interakciók elemzése után</p>
@@ -207,7 +207,7 @@ A rendszer több komponensből áll, amiket a X. ábra szemléltet. A rendszer �
 
 A felhasználói és személyes adatokat a felhasználói adatbázisban tároljuk. Az adatok kezeléséhez egy különálló logikai komponenst fogunk megvalósítani. A CAFF-ok és a hozzátartozó megjegyzések ugyanilyen séma szerint lesznek implementálva (CAFF adatkezelő, CAFF adatbázis). Mivel a CAFF fájlokhoz és a hozzátartozó megjegyzéseket lekérdezésnél össze kell rendelni a megfelelő felhasználóval, ezért létrehozunk egy azonosító lekérése nevű interfészt a két logikai komponens között. A CAFF fájlok és megjegyzésekért felelős CAFF adatkezelő komponensnek szerepkörhöz kötötten kell döntenie az egyes tevékenységek engedélyezéséről vagy tiltásáról. A felhasználók szerepkörét az erre dedikált interfészén keresztül kérdezheti le. Mindkét adatkezelő komponens naplózza az elvégzett tevékenységeket. A CAFF adatkezelő ezen kívül a CAFF fájl megjelenítéséhez és validációjához felhasználja a natív CAFF parser komponenst. Ezt a parser által nyújtott dedikált interfészen keresztül éri el.
 
-![Component-diagram](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/Component-diagram.png)
+![Component-diagram](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/Component-diagram.png)
 
 <p align = "center">
 X. ábra. A CAFF webshop rendszer komponens diagramja</p>
@@ -216,7 +216,7 @@ A rendszer komponens diagramján az UMLsec segítségével jelenítünk meg bizt
 
 Az adatbázist és naplót használó komponensek dependenciákon keresztül mutatják függésüket az erőforrásoktól. Ezeken szintén sztereotípiákkal jelezzük a felhasználás során biztosítandó biztonsági követelményeket. A felhasználók számára elérhető interfészeken tagged value-k mutatják, hogy az azt megvalósító komponenseknek a rendszer milyen megvalósító komponenseknek a rendszer milyen aspektusait kell megvédeniük, ezek szintén látszanak az ábrán a komment szekciókban.
 
-![Component-diagram-umlsec](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/Component-diagram-umlsec.png)
+![Component-diagram-umlsec](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/Component-diagram-umlsec.png)
 
 <p align = "center">
 X. ábra. A CAFF webshop rendszer komponens diagramja</p>
@@ -228,46 +228,46 @@ diagrammot készítettünk.
 
 #### Regisztráció
 
-![sequence-registration](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/sequence-registration.png)
+![sequence-registration](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/sequence-registration.png)
 
 #### Bejelentkezés
 
-![login-squence-diagram](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/login.png)
+![login-squence-diagram](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/login.png)
 
 <p align = "center">
 X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### CAFF letöltése
 
-![seq-diagram-upload](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/sequence-caffload.png)
+![seq-diagram-upload](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/sequence-caffload.png)
 
 <p align = "center">
 X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### CAFF feltöltése
 
-![seq-diagram-upload](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/seq-diagram-upload.png)
+![seq-diagram-upload](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/seq-diagram-upload.png)
 
 <p align = "center">
 X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### CAFF keresés
 
-![caff-search](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/Caff_search.png)
+![caff-search](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/Caff_search.png)
 
 <p align = "center">
 X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### Megjegyzés hozzáadása
 
-![add-comment](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/seq-diagram-add-comment.png)
+![add-comment](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/seq-diagram-add-comment.png)
 
 <p align = "center">
 X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### Felhasználói adat módosítása
 
-![user-data-modification](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/User_data_modification.png)
+![user-data-modification](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/User_data_modification.png)
 
 <p align = "center">
 X. ábra. A CAFF webshop rendszer komponens diagramja</p>
@@ -276,7 +276,7 @@ X. ábra. A CAFF webshop rendszer komponens diagramja</p>
 
 #### Felhasználói adat lekérdezése
 
-![user-data_query](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/tree/84c3247a388276418e27ba80f730f5c89bf80872/img/User_data_query.png)
+![user-data_query](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/blob/84c3247a388276418e27ba80f730f5c89bf80872/img/User_data_query.png)
 
 <p align = "center">
 X. ábra. A CAFF webshop rendszer komponens diagramja</p>
