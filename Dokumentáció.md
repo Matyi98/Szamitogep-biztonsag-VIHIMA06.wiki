@@ -1,5 +1,3 @@
-#  Dokumentáció
-
 ## Kliens oldal dokumentációja
 
 ## Szerver oldal dokumentációja
