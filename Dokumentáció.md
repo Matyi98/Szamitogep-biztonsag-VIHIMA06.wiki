@@ -5,6 +5,8 @@ Egy olyan online áruházat készítettünk, amiben egyedi formátumú animált 
 
 # Alkalmazás felépítése
 
+## Arcitektúra
+
 ## Kliens oldal dokumentációja
 
 ### Felhasználói felület
