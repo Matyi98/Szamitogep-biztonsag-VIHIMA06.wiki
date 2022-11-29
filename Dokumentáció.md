@@ -2,6 +2,7 @@
 
 Egy olyan online áruházat készítettünk, amiben egyedi formátumú animált képeket lehet böngészni. A szoftver a CAFF (CrySyS Animated File Format) formátumot támogatja. A teljes rendszer tartalmaz egy HTTP(S) protokollon elérhető távoli backend szolgáltatást, valamint az ahhoz tartozó webes klienst.
 
+# Telepítési útmutató
 
 # Alkalmazás felépítése
 
@@ -14,9 +15,56 @@ Egy olyan online áruházat készítettünk, amiben egyedi formátumú animált 
 Az alkalmazást elindítva az alábbi nyitóoldal fogad minket:
 ![image](https://user-images.githubusercontent.com/61094345/204385192-2d8d4de2-ce8c-4ac2-8254-5d57e1eda141.png)
 
-A képen látható Home homb erre a nyitóoldalra navigál vissza.  
+A képen látható Home homb erre a nyitóoldalra navigál vissza. Ezen kívül van egy CaffShop, egy Upload, egy Adminisztrációs és egy Profil gomb. Először nézzük az Upload-ot:
+
+#### Upload
+
+Az Upload fülön tudunk képeket feltölteni az áruházba. 
+
+![image](https://user-images.githubusercontent.com/61094345/204615283-abc598f6-25c7-4319-81a6-0b1057498eb5.png)
+
+Kiválasztunk egy caff fájlt a számítógépünkről adunk neki egy nevet és a **Submit** -ra kattintva megtörténik a feltöltés, ez egy kis időt vehet igénybe, a fájl konvertálás pár másodperces múvelet. Mikor ez befejeződött, a feltöltött képünk megjelenik a képernyőn:
+
+![image](https://user-images.githubusercontent.com/61094345/204616017-8156affd-6c00-43b4-a2eb-b1753d26a28a.png)
+
+#### CaffShop
 
 A CaffShop 
+
+A CaffShop fülre kattintva az alábbi nézet fogad: 
+
+![image](https://user-images.githubusercontent.com/61094345/204616575-3ce757fe-a8cf-473f-b109-7de33ffc6346.png)
+
+Baloldalon található egy szűrő, itt név, Creator szerint lehet keresni, illetve a Caff létrehozási dátuma szerint is van lehetőség szűrni. A képek alatt további adatként megjelenik a létrehozó neve és a létrehozás dátuma is. Ezek az adatok a Caff fájl metaadatából származnak. 
+Kattintsunk rá egy képre: 
+
+![image](https://user-images.githubusercontent.com/61094345/204617974-33ec486e-f9fd-4204-a9d1-91af54ec095c.png)
+
+Az alkalmazás ára látható a kép alatt, erre kattintva letöltjük Caff formátumban az adott képet. Jelenleg minden kép $0-ba kerül, ez egy ingyenes Caff webáruház. Mint a képen is látható, kommentek írására is van lehetőség. Mivel a saját felhasználómmal töltöttem fel ezt a képet, a Delete Caff gomb is megjelenik, ha nem a sajátom lenne a kép, akkor nem lenne itt ez a gomb és nem lenne lehetőségem a kép törlésére. Csak az admin és a kép feltöltője tud caff-ot törölni az áruházból. Kommenteket is akkor tudunk törölni/módosítani, ha az a sajátunk, illetve ha adminok vagyunk. A képen látható ceruza ikonra kattinva tehetjük ezt meg.  
+
+#### Adminisztráció
+
+Ez a funkció csak az admin felhasználók számára elérhető.
+
+![image](https://user-images.githubusercontent.com/61094345/204618434-2cadce0d-bcbe-4423-9491-a622f38597af.png)
+
+Mint a képen is látható, itt kezelhetőek az egyes felhasználók, tudunk adni nekik magasabb jogosultságot illetve tudunk törölni is felhasználókat. Jelenleg admin és user jogosultságok léteznek, az ezek közötti különbséget korábban már részleteztük. 
+
+#### Profil
+
+A profilunk szerkesztésére is van lehetőség:
+
+![image](https://user-images.githubusercontent.com/61094345/204619023-d71d888a-4140-45ed-9641-0037bb526e1a.png)
+
+Itt tudunk felhasználónevet, jelszót és emailt módosítani. Email módosításához megerősítő linket küldönk az emailcímre 
+
+#### Regisztráció
+
+Amennyiben nem vagyunk bejelentkezve, felül egy Registration fül is megjelenik, erre kattintva az alábbi form jelenik meg: 
+
+![image](https://user-images.githubusercontent.com/61094345/204619698-edc92d35-9f55-41e1-8ac5-584096efe6cb.png)
+
+Itt az adatok megadása után az emailcímre küldött megerősítő linket el kell fogadni, és ez után lehetőségünk van az újonnan létrehozott felhasználóval bejelentkezni. 
 
 ## Szerver oldal dokumentációja
 
