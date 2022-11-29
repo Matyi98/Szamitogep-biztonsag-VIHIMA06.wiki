@@ -1,3 +1,7 @@
+# Feladat
+
+# Alkalmazás felépítése
+
 ## Kliens oldal dokumentációja
 
 ### Felhasználói felület
@@ -14,3 +18,5 @@ A CaffShop
 ### Adattárolási réteg
 
 ## Parser dokumentációja
+
+## Összefoglaló
