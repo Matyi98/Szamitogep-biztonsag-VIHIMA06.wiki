@@ -44,4 +44,12 @@ frame_1
 
 Illetve létrehoz frame_0, frame_1 .... fájlokat, annak függvényében, hogy mennyi CIFF fájlt tartalmaz a Caff. Ezekben a fájlokban pedig a nyers Ciff szerepel. A Ciff-et a C# kódban később JPG-re alakítjuk át, ez itt már meglehetősen egyszerű, SkiaSharp könyvtár segítségével pixelről-pixelre felépítünk egy Bitmap-et (a Ciff RGB bitjei alapján), amit egy könyvtárbeli függvénnyel JPG-re alakítunk. 
 
+# Tesztelés
+
+## Statikus tesztelés
+
+## Dinamikus tesztelés
+
+## Rendszer integrációs tesztelés
+
 ## Összefoglaló
