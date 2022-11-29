@@ -100,4 +100,4 @@ Illetve létrehoz frame_0, frame_1 .... fájlokat, annak függvényében, hogy m
 
 ## Rendszer integrációs tesztelés
 
-## Összefoglaló
+# Összefoglaló
