@@ -26,18 +26,31 @@ A kapott CAFF formátumot parsolni kellett, mivel ez nem egy általános típusk
 A parser C++ kód ellenőrzi azt, hogy a kapott Caff megfelelő formátumban van-e, mad létrehoz egy **manifest** a kapott bemenet alapján, ami az alábbi formátumú: 
 
 `Creator: Test Creator  
-Creation date: 2020.7.2 14:50  
+
+Creation date: 2020.7.2 14:50 
+ 
 Number of frames: 2  
+
 frame_0  
+
         Duration: 1000  
+
         Caption: Beautiful scenery  
+
         Tags: landscape; sunset; mountains;  
+
         Size (width*height): 1000*667  
+
 frame_1  
+
         Duration: 1000  
+
         Caption: Beautiful scenery  
+
         Tags: landscape; sunset; mountains;   
+
         Size (width*height): 1000*667`  
+
 
 Illetve létrehoz frame_0, frame_1 .... fájlokat, annak függvényében, hogy mennyi CIFF fájlt tartalmaz a Caff. Ezekben a fájlokban pedig a nyers Ciff van benne. 
 
