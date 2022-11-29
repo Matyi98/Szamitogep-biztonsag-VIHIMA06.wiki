@@ -1,4 +1,7 @@
-# Feladat
+# Dokumentáció
+
+Egy olyan online áruházat készítettünk, amiben egyedi formátumú animált képeket lehet böngészni. A szoftver a CAFF (CrySyS Animated File Format) formátumot támogatja. A teljes rendszer tartalmaz egy HTTP(S) protokollon elérhető távoli backend szolgáltatást, valamint az ahhoz tartozó webes klienst.
+
 
 # Alkalmazás felépítése
 
