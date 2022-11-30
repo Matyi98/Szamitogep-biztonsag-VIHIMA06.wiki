@@ -6,7 +6,7 @@ Egy olyan online áruházat készítettünk, amiben egyedi formátumú animált 
 
 # Alkalmazás felépítése
 
-## Arcitektúra
+Az alkalmazás egy kétrégetű monolit full stack alkalmazás. 
 
 ## Kliens oldal dokumentációja
 
