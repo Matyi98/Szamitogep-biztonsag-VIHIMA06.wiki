@@ -119,6 +119,40 @@ A fő funkciókat manuálisan teszteltük.
 
 Kidolgoztunk forgatókönyveket, hogy milyen utakat kell bejárni és letesztelni.
 
+1. Go to page -> click to upload
+
+    Elvárt eredmény:
+    Átirányít a login oldalra.
+
+1. Go to page -> login -> upload CAFF
+
+    Elvárt eredmény:
+    Átirányít a feltöltött CAFF részletes nézetére.
+
+1. Go to page -> login -> click CaffShop -> test: paging, searching -> test click on CAFF
+
+    Elvárt eredmény:
+    Átirányít a kattintott CAFF részletes nézetére.
+
+A részletes nézeten:
+
+- Komment írás, szerkesztés, törlés
+- Komment írás, kijelentkezés
+- Bejelentkezés másik felhasználóval -> nem tudja szerkeszteni az előző felhasználó kommentjeit
+- Komment írás, kijelentkezés
+- Bejelentkezés adminnal -> tudja törölni mindkét user kommentjeit
+
+Ezeken kívül teszteltük a CAFF törlését, e-mail módosítását és user törlését. Minden funkció esetén a jogosultságok megfelelően voltak beállítva.
+
+#### Egyedi CAFF-ok
+
+Készítettünk egy CAFF encodert, ami segítségével elő tudtunk állítani egyéb helyes és hibás CAFF-okat is. A programunk sikeresen fel tudta dolgozni a helyes CAFF-okat, a helytelenek esetén pedig átirányított egy hiba oldalra, és a CAFF nem került be adatbázisba.
+
+Kipróbáltuk az alkalmazást olyan saját CAFF-okon, amikben például a MAGIC érték helytelen volt, valamelyik content_length/header_length helytelen volt. Ezek esetén mindig egy általános hibaoldalra irányított az alkalmazás.
+
+Nem volt célunk helytelen CAFF-ok helyreállításnak megkísérlése, ezért a hibaoldalra irányítás számunkra egy elvárt és helyes viselkedés.
+
+Mivel a CAFF szabvány lazán definiált, ezért lehetnek olyan CAFF-ok ami a mi értelmezésünk szerint helytelenek, de a szabvány szerint nem egyértelmű. Ezeket az alkalmazásunk biztosan nem fogja tudni feldolgozni, de ez az elvárt viselkedés. Ilyen például a byte order az számokat kódoló mezők esetén.
 
 
 ### Automatikus tesztelés
