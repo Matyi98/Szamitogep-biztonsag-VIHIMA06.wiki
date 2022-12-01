@@ -105,10 +105,7 @@ Az analízis által kimutatott 2 biztonsági hiba egy külső jquery csomagból 
 A másik hiba egy keretrendszer által generált kódrészletből jön:
 ![image](https://user-images.githubusercontent.com/33226948/205053196-5b377fe8-dd55-42c1-929a-7b912d69b922.png)
 
-
-Az eredmények alapján javítottuk a kódot..
-
-TODO
+Utána néztünk a problémának. A statikus Error page esetén ez jól van így.
 
 ## Dinamikus tesztelés
 
