@@ -70,6 +70,14 @@ Itt az adatok megadása után az emailcímre küldött megerősítő linket el k
 
 ### Adattárolási réteg
 
+#### Entity Framework Core
+
+#### Entitások
+
+### Adatbázis-diagram
+
+![kép](https://user-images.githubusercontent.com/61698307/205072260-5be904f4-28e2-4c22-8a84-81d45b785ee4.png)
+
 ## Parser dokumentációja
 A kapott CAFF formátumot parsolni kellett, mivel ez nem egy általános típusként használható formátum. A kapott formátum egy számunkra is használható formátumba alakítását egy C++-ban írt alkalmazás segítségével végezzük. A programnak ezt a részét azért más nyelven írtuk, mert itt fontos volt, hogy minél hatékonyabban/gyorsabban történjen a Parsolás, mivel nagyobb fájlok feldolgozásáról van szó, és a C++ kód egészen biztosan gyorsabban végzi el a feladatot, a többszörös fájlba írás/olvasás műveletek és a nyelvek közti akadályok megoldása ellenére is. A c# kódba való integrálást úgy valósítottuk meg, hogy a C++ programból készítettünk egy .exe fájlt, amit a CliWrapper külső könyvtár segítségével futtatunk, ez a parsolás eredményét fájlba kiírja, ezt pedig mi visszaolvassuk. 
 
