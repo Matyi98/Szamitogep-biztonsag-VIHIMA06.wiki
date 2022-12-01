@@ -107,8 +107,18 @@ A másik hiba egy keretrendszer által generált kódrészletből jön:
 
 Utána néztünk a problémának. A statikus Error page esetén ez jól van így.
 
+A Sonarqube által talált bugok az alkalmazás mellé csomagolt külső javascript és css könyvtárakból jöttek: jquery, bootstrap. Ezeket nem javítottuk
+
 ## Dinamikus tesztelés
 
-## Rendszer integrációs tesztelés
+Az alkalmazást manuálisan és automatizáltan is teszteltük.
+
+### Manuális tesztelés
+
+tbd
+
+### Automatikus tesztelés
+
+tbd
 
 # Összefoglaló
