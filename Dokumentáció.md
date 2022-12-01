@@ -117,6 +117,10 @@ Az alkalmazást manuálisan és automatizáltan is teszteltük.
 
 A fő funkciókat manuálisan teszteltük. 
 
+Kidolgoztunk forgatókönyveket, hogy milyen utakat kell bejárni és letesztelni.
+
+
+
 ### Automatikus tesztelés
 
 tbd
