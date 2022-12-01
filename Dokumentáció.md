@@ -98,6 +98,14 @@ Illetve létrehoz frame_0, frame_1 .... fájlokat, annak függvényében, hogy m
 
 A projekten futtattunk statikus ellenőrző eszközöket. Először csak a VisualStudio-ba épített eszközöket futtattuk, majd a projekt végén futtattunk egy Sonarqube analízist is. Ennek az eredménye:
 ![image](https://user-images.githubusercontent.com/33226948/205051755-6d30b699-8cb7-4276-bbaa-efeb80e6164b.png)
+
+Az analízis által kimutatott 2 biztonsági hiba egy külső jquery csomagból jön. Ezt DoS sérülékenységnek jelölte meg tévesen, hiszen az adott kódrészlet a kliens böngészőben fut, tehát nem lehet vele leterhelni a szervert.
+![image](https://user-images.githubusercontent.com/33226948/205052962-ff683d77-a99f-4400-92a3-f10c353b302d.png)
+
+A másik hiba egy keretrendszer által generált kódrészletből jön:
+![image](https://user-images.githubusercontent.com/33226948/205053196-5b377fe8-dd55-42c1-929a-7b912d69b922.png)
+
+
 Az eredmények alapján javítottuk a kódot..
 
 TODO
