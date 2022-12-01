@@ -115,7 +115,7 @@ Az alkalmazást manuálisan és automatizáltan is teszteltük.
 
 ### Manuális tesztelés
 
-tbd
+A fő funkciókat manuálisan teszteltük. 
 
 ### Automatikus tesztelés
 
