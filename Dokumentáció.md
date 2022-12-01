@@ -96,6 +96,12 @@ Illetve létrehoz frame_0, frame_1 .... fájlokat, annak függvényében, hogy m
 
 ## Statikus tesztelés
 
+A projekten futtattunk statikus ellenőrző eszközöket. Először csak a VisualStudio-ba épített eszközöket futtattuk, majd a projekt végén futtattunk egy Sonarqube analízist is. Ennek az eredménye:
+![image](https://user-images.githubusercontent.com/33226948/205051755-6d30b699-8cb7-4276-bbaa-efeb80e6164b.png)
+Az eredmények alapján javítottuk a kódot..
+
+TODO
+
 ## Dinamikus tesztelés
 
 ## Rendszer integrációs tesztelés
