@@ -78,6 +78,18 @@ Itt az adatok megadása után az emailcímre küldött megerősítő linket el k
 
 ![kép](https://user-images.githubusercontent.com/61698307/205072260-5be904f4-28e2-4c22-8a84-81d45b785ee4.png)
 
+### Naplózás
+
+A különböző felhasználói és adminisztrátori tevékenységek naplózásra kerülnek. A következő képen látható egy bejegyzés CAFF feltöltéséről.
+
+![upload_log](https://user-images.githubusercontent.com/61622415/205315597-c7865b95-1f08-4413-8def-5361ea125640.PNG)
+
+Az alábbi képen látható bejegyzésben látható egy felhasználó törlése.
+
+![delete_user_log](https://user-images.githubusercontent.com/61622415/205315907-d0321caa-d1f0-458e-b05a-9069e18076fc.PNG)
+
+Továbbá hasonlóan naplózásra kerül a kommentek létrehozása, szerkesztése, törlése, a felhasználói bejelentkezés, CAFF letöltése stb.
+
 ## Parser dokumentációja
 A kapott CAFF formátumot parsolni kellett, mivel ez nem egy általános típusként használható formátum. A kapott formátum egy számunkra is használható formátumba alakítását egy C++-ban írt alkalmazás segítségével végezzük. A programnak ezt a részét azért más nyelven írtuk, mert itt fontos volt, hogy minél hatékonyabban/gyorsabban történjen a Parsolás, mivel nagyobb fájlok feldolgozásáról van szó, és a C++ kód egészen biztosan gyorsabban végzi el a feladatot, a többszörös fájlba írás/olvasás műveletek és a nyelvek közti akadályok megoldása ellenére is. Az erről való meggyőződés érdekében készült egy _HappParserPy_-is, ami a projektben is megtalálható. Ez lényegében ugyanazt a feladatot végzi el, mint a C++ kód, csak pythonban megírva. Jóval könnyebb volt megírni pythonban, így ezt a kódot _tervként_ használtuk. Az volt a tapasztalat, hogy a C++ valóban jóval gyorsabban végzi el a műveletet. A c# kódba való integrálást úgy valósítottuk meg, hogy a C++ programból készítettünk egy .exe fájlt, amit a CliWrapper külső könyvtár segítségével futtatunk, ez a parsolás eredményét fájlba kiírja, ezt pedig mi visszaolvassuk. 
 
