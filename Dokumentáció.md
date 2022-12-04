@@ -235,13 +235,13 @@ Fuzzolásra az afl-fuzzer nevű dinamikus tesztelő tool-t használtuk, 4 ciklus
 
 Ezt a dokumentációban is említett python encoder segítségével alakítottuk CAFF formátumba.  
 
-Ez már kellően kicsi volt, pár 10 perc alatt le is futott a fuzzer.
+Ez már kellően kicsi volt, pár 10 perc (per ciklus) alatt le is futott a fuzzer.
 
 A futtatás eredménye az alábbi képen látható:
 
 ![fuzz](https://user-images.githubusercontent.com/61622415/205507353-f8c9917c-9476-47c9-8789-cbb2d54e3122.PNG)
 
-A crashek közül utánanéztünk néhány okának, alapvetően a parserünk úgy működik, hogy hibát dob és _1-el tér vissza_ amennyiben a bemeneti CAFF validációja elbukik. Ennek több oka is lehet, ezeket külön-külön nem kezeltük le a parserben, mert nem volt célja a házifeladatnak, hogy megmondja, **miért nem jó a CAFF**, nem is igértünk ilyen funkciót a specifikációban, nagy lett volna az _overheadja_ egy ilyen funkcionalításnak, de mindenképpen egy esetleges továbblépési lehetősége a házi feladatnak. A hibás lefutást később a C# backendjében egységesen és helyesen lekezeljük. A fuzzer további eredményeit is elemeztük, és arra jutottunk, hogy nem szükséges a C++ kód módisítása.  
+A crashek közül utánanéztünk néhány okának, alapvetően a parserünk úgy működik, hogy hibát dob és _1-el tér vissza_ amennyiben a bemeneti CAFF validációja elbukik. Ennek több oka is lehet, ezeket külön-külön nem kezeltük le a parserben, mert nem volt célja a házifeladatnak, hogy megmondja, miért nem jó a CAFF, nem is igértünk ilyen funkciót a specifikációban, nagy lett volna az _overheadja_ egy ilyen funkcionalításnak, de mindenképpen egy esetleges továbblépési lehetősége a házi feladatnak. A hibás lefutást később a C# backendjében egységesen és helyesen lekezeljük. A fuzzer további eredményeit is elemeztük, és arra jutottunk, hogy nem szükséges a C++ kód módisítása.  
 
 ### Validáció és Verifikáció
 
