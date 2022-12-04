@@ -182,7 +182,7 @@ tbd
 
 ### Validáció és Verifikáció
 
-A tesztelés során az elkészült programot és annak funkcionalításait összehasonlítottuk a specifikációban meghatározottakkal is, a fejlesztés folyamán nagyban támazkodtunk erre a dokumentumra. Minden itt leírt funkció megvalósult, ezekre részletesebben nem térünk ki a dokumentációban, lásd. [specifikációt](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/wiki/HF-Tervezes) ennek kapcsán. 
+A tesztelés során az elkészült programot és annak funkcionalításait összehasonlítottuk a specifikációban meghatározottakkal is, a fejlesztés folyamán nagyban támazkodtunk erre a dokumentumra. Minden itt leírt funkció megvalósult, kiemelten figyeltünk az itt felsorolt **biztonsági funkcionalitások** megvalósítására is. ezekre részletesebben nem térünk ki a dokumentációban, lásd. [specifikációt](https://github.com/Matyi98/Szamitogep-biztonsag-VIHIMA06/wiki/HF-Tervezes) ennek kapcsán. 
 
 Manuális tesztelés során, ahogy fentebb is leírtuk, az alkalmazás összes funkcióját kipróbáltuk. Manuális tesztelés során tapasztaltunk 1-2 helyen hosszabb betöltési időt, ezek javítására több optimalizációt is végeztünk a kódban így jelen pillanatban sikerült elérni egy jó működési sebességet. Optimalizáció során ciklusokat alakítottunk át, az adatbázis műveletekkel kapcsolatos függvényeket gyorsítottuk fel, beépítettünk egy lehetőséget a kép felbontás állítására (1-100 közötti érték megadásával), illetve például egy tuple osztályt használó függvény "inline"-osításával is érezhető gyorsulást értünk el. Szemléletes példa, hogy először egy Caff fájl feltöltése bő fél percig tartott, az optimalizációnak köszönhetően ez pár másodpercre csökkent. 
 
