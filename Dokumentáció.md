@@ -230,7 +230,7 @@ Mivel a CAFF szabvány lazán definiált, ezért lehetnek olyan CAFF-ok ami a mi
 A C++ kód (parser logikája) dinamikus tesztelésére fuzzolást használtunk. 
 Fuzzolásra az afl-fuzzer nevű dinamikus tesztelő tool-t használtuk, 4 cikluson keresztül. Mivel a fuzzernek bemenet limitje volt, és a nagyjából 4 mb-os CAFF túl nagy volt ahhoz, hogy ezt használjuk fuzzolásra, ezért az alábbi 10x10 pixeles képpel futtatuk a fuzzert:
 
-![Screenshot from 2022-12-04 19-30-37](https://user-images.githubusercontent.com/61094345/205508827-fa431d83-d529-4696-b6d6-7b0108c727f0.png)
+![Screenshot from 2022-12-04 19-38-16](https://user-images.githubusercontent.com/61094345/205509152-dbc06fcf-5014-4a94-9165-766ee364e99a.png)
 
 Ezt a dokumentációban is említett python encoder segítségével alakítottuk CAFF formátumba.  
 
