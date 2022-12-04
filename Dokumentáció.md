@@ -38,7 +38,7 @@ Az Upload fülön tudunk képeket feltölteni az áruházba.
 
 ![image](https://user-images.githubusercontent.com/61094345/204615283-abc598f6-25c7-4319-81a6-0b1057498eb5.png)
 
-Kiválasztunk egy caff fájlt a számítógépünkről adunk neki egy nevet és a **Submit** -ra kattintva megtörténik a feltöltés, ez egy kis időt vehet igénybe, a fájl konvertálás pár másodperces múvelet. Mikor ez befejeződött, a feltöltött képünk megjelenik a képernyőn:
+Kiválasztunk egy caff fájlt a számítógépünkről adunk neki egy nevet és a **Submit** -ra kattintva megtörténik a feltöltés, ez egy kis időt vehet igénybe, a fájl konvertálás pár másodperces művelet. Mikor ez befejeződött, a feltöltött képünk megjelenik a képernyőn:
 
 ![image](https://user-images.githubusercontent.com/61094345/204616017-8156affd-6c00-43b4-a2eb-b1753d26a28a.png)
 
@@ -55,7 +55,7 @@ Kattintsunk rá egy képre:
 
 ![image](https://user-images.githubusercontent.com/61094345/204617974-33ec486e-f9fd-4204-a9d1-91af54ec095c.png)
 
-Az alkalmazás ára látható a kép alatt, erre kattintva letöltjük Caff formátumban az adott képet. Jelenleg minden kép $0-ba kerül, ez egy ingyenes Caff webáruház. Mint a képen is látható, kommentek írására is van lehetőség. Mivel a saját felhasználómmal töltöttem fel ezt a képet, a Delete Caff gomb is megjelenik, ha nem a sajátom lenne a kép, akkor nem lenne itt ez a gomb és nem lenne lehetőségem a kép törlésére. Csak az admin és a kép feltöltője tud caff-ot törölni az áruházból. Kommenteket is akkor tudunk törölni/módosítani, ha az a sajátunk, illetve ha adminok vagyunk. A képen látható ceruza ikonra kattinva tehetjük ezt meg.  
+Az alkalmazás ára látható a kép alatt, erre kattintva letöltjük Caff formátumban az adott képet. Jelenleg minden kép $0-ba kerül, ez egy ingyenes Caff webáruház. Mint a képen is látható, kommentek írására is van lehetőség. Mivel a saját felhasználómmal töltöttem fel ezt a képet, a Delete Caff gomb is megjelenik, ha nem a sajátom lenne a kép, akkor nem lenne itt ez a gomb és nem lenne lehetőségem a kép törlésére. Csak az admin és a kép feltöltője tud caff-ot törölni az áruházból. Kommenteket is akkor tudunk törölni/módosítani, ha az a sajátunk, illetve ha adminok vagyunk. A képen látható ceruza ikonra kattintva tehetjük ezt meg.  
 
 #### Adminisztráció
 
@@ -81,17 +81,44 @@ Amennyiben nem vagyunk bejelentkezve, felül egy Registration fül is megjelenik
 
 Itt az adatok megadása után az emailcímre küldött megerősítő linket el kell fogadni, és ez után lehetőségünk van az újonnan létrehozott felhasználóval bejelentkezni. 
 
-## Szerver oldal dokumentációja
+## Szerver oldal dokumentációja (Adattárolási réteg)
 
-### Adattárolási réteg
+### Entity Framework Core
 
-#### Entity Framework Core
+Az adatokat egy Microsoft SQL Server-be mentjük el az Entity FrameWork Core ORM (object-relational mapper) keretrendszer segítségével. A táblákat a Code-First megközelítéssel csináltuk meg. Itt az EF Core létrehozza az adatbázist és a táblákat migráció segítségével az entitás osztályokban megadott konvenciók és konfigurációk alapján. Az adatelérést egy model-en keresztül érjük, ez nálunk a CaffDbContext, ami leszármazik az EFCore DbContext osztályából. A CaffDbContext automatikusan biztosítja a felsőbb rétegek számára, hogy az entitásainkat létrehozzuk, módosítsuk, lekérjük illetve töröljük.
 
-#### Entitások
+### Entitások
+
+4 darab entitást hoztunk létre az adatbázis generálásához.
+
+- Caff: Ez tartalmazza egy darab CAFF fájl tulajdonságait, mint például: Creator, CreatorDate, NumberOfFrames (CaffParser-ből adjuk meg ezeket) és a teljes bináris caff fájlt a letöltéshez. Egy Caff-nak lehet bármennyi Image példánya.
+- Image: Ez tartalmazza egy Ciff részlet tulajdonságait, mint például: Duration, Caption, Width, Height (CaffParser-ből adjuk meg ezeket) és egy Preview mezőt, ami a Ciff képet egy jpg formátumban tárolja el a webshop megjelenítéshez.
+- Comment: Egy Caff alá írt komment dolgait tartalmazza, mint például: Text (a komment szövege), CreationDate (mikor lett létrehozva a komment), UserId (ki írta a kommentet) és CaffId (felhasználó melyik Caff alá kommentelt).
+- User: Egy felhasználó tulajdonságait tartalmazza. Alapvetően az IdentityUser tulajdonságait örökli (például: UserName, Password, email stb.). Mi hozzáadtunk egy CustomName mezőt, illetve egy felhasználónak lehet bármennyi Caff példánya és kommentje.
+
+Minden entitás példányt egy Id elsődleges kulcs segítségével azonosítunk.
 
 ### Adatbázis-diagram
 
 ![kép](https://user-images.githubusercontent.com/61698307/205072260-5be904f4-28e2-4c22-8a84-81d45b785ee4.png)
+
+### Üzleti logika
+
+Az ICaffFacade interfészen keresztül érhető el a szerver oldal üzleti logikája a webes rétegből. A bemenő és kimenő paramétereknél Domain objektumokat használunk. Ez azért fontos, hogy csak a megfelelő adatok menjenek fel a kérésnél az entitásokból. Az interfész a következő funkcionalitásokat tartalmazza:
+
+- PagedSearch: A megadott oldal és keresési paraméterek alapján visszaad egy oldalnyi Caff-ot. Egy oldalon max 4 darab Caff férhet el.
+- GetPreview: Visszadja a lekért caff-nak az első megjeleníthető képét.
+- GetImage: Visszaadja a lekért képet.
+- BuyCaff: Megveszi a felhasználó a lekért Caff-ot, tehát visszaadja az adott bináris caff-ot.
+- UploadCaff: Feltölti a paraméterben kapott Caff-ot. A feltöltön Caff-on futtatjuk a parser-t, amiből megkapjuk a Caff adatokat. Ezeket elmentjük egy az egyben az adatbázisba, kivétel a képek, amiken még futtatunk egy konvertálót, ami visszaadja megjeleníthető formátumban és ezt mentjük el.
+- WriteComment: Elmentjük a kapott kommentet az adatbázisba.
+- ModifyComment: Módosítjuk a kapott azonosítójú kommentet az adatbázisban.
+- DeleteComment: Töröljük a kapott azonosítójú kommentet.
+- GetComments: Visszaadjuk a lekért Caff-nak az összes kommentjét.
+- GetCommentById: Visszaadja a lekért kommentet.
+- DeleteUser: Törli a kapott azonosítójú felhasználót.
+
+Ha nincs az adatbázisban a lekért entitás, akkor mindig EntityNotFound hibát dobunk, amit a webes réteg helyesen lekezel.
 
 ### Naplózás
 
