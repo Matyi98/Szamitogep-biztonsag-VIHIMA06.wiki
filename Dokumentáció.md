@@ -4,6 +4,23 @@ Egy olyan online áruházat készítettünk, amiben egyedi formátumú animált 
 
 # Telepítési útmutató
 
+## Autentikáció és autorizáció
+
+Az autentikáció és autorizáció megvalósítására az [ASP.NET Core Identity](https://learn.microsoft.com/en-us/aspnet/core/security/authentication/identity?view=aspnetcore-7.0&tabs=visual-studio) keretrendszert használtuk. A bejelentkezési, regisztrációs és minden egyéb felhasználókezeléssel kapcsolatos oldalt a [Scaffold Identity](https://learn.microsoft.com/en-us/aspnet/core/security/authentication/scaffold-identity?view=aspnetcore-6.0&tabs=visual-studio) sablonból generáltuk.
+
+A használt keretrendszer megvalósít minden felhasználókezeléssel kapcsolatos biztonsági követelményt.
+
+### Autorizáció kikényszerítése
+
+Ha egy műveletre az adott felhasználó nem jogosult, akkor a felhasználói felületen ki sem rendereljük az adott akcióhoz a gombot.
+
+![image](https://user-images.githubusercontent.com/33226948/205487433-8d4afae1-62c2-4170-a5e9-712a57ae2ac9.png)
+
+Viszont, hogy ne lehessen ügyesen szerkesztett HTTP kérésekkel kijátszani a rendszert, minden műveletet szerver oldalon is ellenőrzünk:
+
+![image](https://user-images.githubusercontent.com/33226948/205487565-c2318b1a-53fd-4fc2-b4f0-faf43aba8e80.png)
+
+
 # Alkalmazás felépítése
 
 Az alkalmazás egy kétrégetű monolit full stack alkalmazás. 
