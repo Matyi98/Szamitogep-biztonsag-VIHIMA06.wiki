@@ -216,6 +216,11 @@ Nem volt célunk helytelen CAFF-ok helyreállításnak megkísérlése, ezért a
 
 Mivel a CAFF szabvány lazán definiált, ezért lehetnek olyan CAFF-ok ami a mi értelmezésünk szerint helytelenek, de a szabvány szerint nem egyértelmű. Ezeket az alkalmazásunk biztosan nem fogja tudni feldolgozni, de ez az elvárt viselkedés. Ilyen például a byte order az számokat kódoló mezők esetén.
 
+### Fuzzing
+
+Fuzzolásra az afl-fuzzer nevű tool-t használtuk. A futtatás eredménye az alábbi képen látható.
+
+![fuzz](https://user-images.githubusercontent.com/61622415/205507353-f8c9917c-9476-47c9-8789-cbb2d54e3122.PNG)
 
 ### Automatikus tesztelés
 
