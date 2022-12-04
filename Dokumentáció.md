@@ -2,8 +2,6 @@
 
 Egy olyan online áruházat készítettünk, amiben egyedi formátumú animált képeket lehet böngészni. A szoftver a CAFF (CrySyS Animated File Format) formátumot támogatja. A teljes rendszer tartalmaz egy HTTP(S) protokollon elérhető távoli backend szolgáltatást, valamint az ahhoz tartozó webes klienst.
 
-# Telepítési útmutató
-
 ## Autentikáció és autorizáció
 
 Az autentikáció és autorizáció megvalósítására az [ASP.NET Core Identity](https://learn.microsoft.com/en-us/aspnet/core/security/authentication/identity?view=aspnetcore-7.0&tabs=visual-studio) keretrendszert használtuk. A bejelentkezési, regisztrációs és minden egyéb felhasználókezeléssel kapcsolatos oldalt a [Scaffold Identity](https://learn.microsoft.com/en-us/aspnet/core/security/authentication/scaffold-identity?view=aspnetcore-6.0&tabs=visual-studio) sablonból generáltuk.
