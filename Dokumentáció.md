@@ -156,6 +156,15 @@ Illetve létrehoz frame_0, frame_1 .... fájlokat, annak függvényében, hogy m
 
 # Tesztelés
 
+## Unit és integrációs tesztelés
+A fejlesztés során számos tesztet implementáltunk, hogy ellenőrizzük a szoftver helyes működését. A megvalósított unit tesztek elsősorban az adatbázis műveleteket ellenőrzik, ehhez az Entity Framework Core In-Memory, Coverlet, valamint az XUnit csomagokat használtuk. Az integrációs tesztelés során a Facade - ez valósítja meg az összeköttetést a frontend és a backend között - függvényeit teszteltük azok teljes mélységében, így például azt a funkciót is ellenőriztük, amikor a parser segítségével egy Caff fájlt feltöltünk. Az integrációs teszteléshez is az előbb említett könyvtárakat használtuk. A tesztelés során az alábbi kódlefedettség született:
+ 
+![cov1](https://user-images.githubusercontent.com/61805419/205508563-aa17647e-e26a-42b4-870a-48943ac47668.png)
+ 
+![cov2](https://user-images.githubusercontent.com/61805419/205508617-e167f2ef-cf1b-4f77-84f2-a9e3b8cfe43b.png)
+ 
+A statisztikák jól mutatják, hogy a kód lényegi részét lefedik a tesztek, csupán a minta felhasználó hozzáadása nincs tesztelve, de ez nem szükséges, hiszen az csak a prototípus miatt van benne, a production kódból eltávolításra kerülne.
+
 ## Statikus tesztelés
 
 A projekten futtattunk statikus ellenőrző eszközöket. Először csak a VisualStudio-ba épített eszközöket futtattuk, majd a projekt végén futtattunk egy Sonarqube analízist is. Ennek az eredménye:
